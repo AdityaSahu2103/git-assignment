@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "Content from main branch" 
+=======
+"Content from conflict branch" 
+>>>>>>> conflict-branch
